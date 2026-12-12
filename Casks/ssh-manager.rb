@@ -1,5 +1,5 @@
 cask "ssh-manager" do
-  version "1.0.2"
+  version "1.0.3"
   sha256 :no_check
 
   url "https://github.com/niravsutariya/SSH-Manager/releases/download/v#{version}/SSH-Manager-#{version}.dmg"
